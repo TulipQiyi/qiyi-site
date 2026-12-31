@@ -1,0 +1,23 @@
+/* Qiyi 内容适配：作品截图与生活卡片沿用原站设计令牌与布局 */
+.qiyi-visual{display:grid;gap:16px;width:100%;min-width:0}
+.qiyi-visual-shot{border:1px solid var(--rule);border-radius:var(--r-l);overflow:hidden;background:var(--paper-2);box-shadow:0 26px 60px -38px rgba(0,0,0,.55)}
+.plate[data-tone="ink"] .qiyi-visual-shot{border-color:var(--block-rule);background:var(--block-2)}
+.plate[data-tone="blue"] .qiyi-visual-shot{border-color:rgba(244,239,227,.24);background:#14304c}
+.qiyi-visual-shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+.qiyi-visual-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;color:var(--ink-2);font-size:.86rem}
+.plate[data-tone="ink"] .qiyi-visual-meta{color:var(--on-block-2)}
+.plate[data-tone="blue"] .qiyi-visual-meta{color:var(--on-blue-2)}
+.qiyi-visual-kind{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase}
+.qiyi-visual-stat{display:inline-flex;align-items:baseline;gap:5px;white-space:nowrap}
+.qiyi-visual-stat b{font-family:var(--font-head);font-weight:400;font-size:1.5rem;line-height:1;color:var(--ink)}
+.plate[data-tone="ink"] .qiyi-visual-stat b{color:var(--on-block)}
+.plate[data-tone="blue"] .qiyi-visual-stat b{color:var(--on-blue)}
+.plate-points dt{font-family:var(--font-head);font-weight:400;font-size:1.55rem;line-height:1;color:var(--ink)}
+.qiyi-life-shot{width:100%;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--rule);background:var(--paper-2)}
+.qiyi-life-shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.qiyi-life-date{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;color:var(--ink-3);margin-bottom:12px}
+.qiyi-life-note{font-size:1rem;line-height:1.75;color:var(--ink-2)}
+.qiyi-rs-figure .rs-bars li strong{font-size:clamp(1.3rem,2vw,1.9rem)}
+.qiyi-rs-figure .rs-bars li span{max-width:11em}
+/* 与参考首屏一致地收紧字标上方留白，确保 2000×976 视口下 JUSTQIYI 的 J/Q 底部完整可见 */
+.hero-art .wm-wide{margin-top:-11%}

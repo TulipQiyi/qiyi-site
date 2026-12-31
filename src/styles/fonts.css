@@ -1,0 +1,9 @@
+@font-face{font-family:"Smiley";src:url("../assets/fonts/SmileySans-Oblique.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url("../assets/fonts/IBMPlexSans-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2026,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Sans";src:url("../assets/fonts/IBMPlexSans-600.woff2") format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2026,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Mono";src:url("../assets/fonts/IBMPlexMono-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2026,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Mono";src:url("../assets/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201D,U+2026,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Sans Zh";src:url("../assets/fonts/IBMPlexSans-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00B6,U+00B8-00FF,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Sans Zh";src:url("../assets/fonts/IBMPlexSans-600.woff2") format("woff2");font-weight:600;font-display:swap;unicode-range:U+0000-00B6,U+00B8-00FF,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Mono Zh";src:url("../assets/fonts/IBMPlexMono-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00B6,U+00B8-00FF,U+2190-2193,U+2212}
+@font-face{font-family:"IBM Plex Mono Zh";src:url("../assets/fonts/IBMPlexMono-500.woff2") format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-00B6,U+00B8-00FF,U+2190-2193,U+2212}

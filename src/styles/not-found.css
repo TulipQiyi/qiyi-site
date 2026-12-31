@@ -1,0 +1,6 @@
+html{height:100%;background:#0d1b2a;color:#f4efe3;font:400 1.1rem/1.7 "PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif}
+body{box-sizing:border-box;min-height:100%;margin:0}
+#root{box-sizing:border-box;min-height:100vh;padding:clamp(24px,5vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+p{margin:0;max-width:28em}
+a{color:inherit;font-weight:600;text-underline-offset:4px}
+svg{display:block;width:100%;height:auto;fill:currentColor}
