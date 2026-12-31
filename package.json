@@ -6,8 +6,9 @@
   "description": "JUSTQIYI personal site — TypeScript + React",
   "scripts": {
     "sync:feed": "node scripts/sync-feed.mjs",
-    "dev": "node scripts/sync-feed.mjs && vite --host 127.0.0.1 --port 6069",
-    "build": "node scripts/sync-feed.mjs && tsc --noEmit && vite build",
+    "sync:github": "node scripts/sync-github.mjs",
+    "dev": "node scripts/sync-feed.mjs && node scripts/sync-github.mjs && vite --host 127.0.0.1 --port 6069",
+    "build": "node scripts/sync-feed.mjs && node scripts/sync-github.mjs && tsc --noEmit && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4173",
     "typecheck": "tsc --noEmit"
   },

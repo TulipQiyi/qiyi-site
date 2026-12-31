@@ -1,12 +1,17 @@
 import liveJson from '../data/live.json';
-import { qi, qiyiTimeline } from '../data/qiyi';
+import { qi } from '../data/qiyi';
 import { content, t } from '../lib/core';
 import { fill, formatClock, formatDay } from '../lib/format';
 import { postText } from '../lib/posts';
-import type { Language, LiveData } from '../types';
+import type { Language, LiveData, LogEntry } from '../types';
 
 const live = liveJson as unknown as LiveData;
 const archiveUrl = `${content.live.blog.replace(/\/+$/, '')}/archive/`;
+
+function logText(item: LogEntry, language: Language): string {
+  if (item.type === 'release') return fill(t('logRelease', language), { tag: item.tag ?? '' });
+  return t(item.type === 'repo' ? 'logRepo' : 'logPush', language);
+}
 
 export function Latest({ language }: { language: Language }) {
   const lang = language;
@@ -14,6 +19,7 @@ export function Latest({ language }: { language: Language }) {
   const lead = posts[0];
   const rest = posts.slice(1, 5);
   const leadText = lead ? postText(lead, lang) : null;
+  const codeLog = live.github?.log ?? [];
   const updatedAt = `${formatDay(live.syncedAt, lang)} ${formatClock(live.syncedAt)}`;
   return (
     <section className="latest section" id="blog" data-tone="paper" aria-labelledby="blog-title">
@@ -59,14 +65,22 @@ export function Latest({ language }: { language: Language }) {
         </div>
         <aside className="worklog" aria-labelledby="worklog-title">
           <h3 id="worklog-title">{t('logTitle', language)}</h3>
-          <ol className="worklog-list">
-            {qiyiTimeline.map((item) => (
-              <li key={item.y}>
-                <a href="#route"><time dateTime={item.y}>{item.y}</time><strong>{qi.name} / {qi.latin}</strong><span>{lang === 'en' ? item.textEn : item.text}</span></a>
-              </li>
-            ))}
-          </ol>
-          <p className="more"><a className="text-link" href="#route">{t('logAll', language)}<svg><use href="#i-down" /></svg></a></p>
+          {codeLog.length > 0 ? (
+            <ol className="worklog-list">
+              {codeLog.map((item, index) => (
+                <li key={`${item.repo}-${item.type}-${item.at}-${index}`}>
+                  <a href={item.url} target="_blank" rel="noopener noreferrer">
+                    <time dateTime={item.at}>{formatDay(item.at, lang)}</time>
+                    <strong>{item.repo}</strong>
+                    <span>{logText(item, language)}</span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p className="post-summary">{lang === 'en' ? 'No public GitHub activity in the last 120 days.' : '最近 120 天没有公开的 GitHub 动态。'}</p>
+          )}
+          <p className="more"><a className="text-link" href={qi.github} target="_blank" rel="noopener noreferrer">{t('logAll', language)}<svg><use href="#i-up" /></svg></a></p>
         </aside>
       </div>
     </section>

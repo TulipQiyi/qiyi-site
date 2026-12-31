@@ -1,13 +1,68 @@
 {
- "syncedAt": "2026-12-31T15:32:39Z",
+ "syncedAt": "2026-12-31T16:21:56Z",
  "times": {
-  "posts": "2026-12-31T15:32:39Z"
+  "posts": "2026-12-31T16:21:56Z",
+  "github": "2026-12-31T16:21:56Z"
  },
  "github": {
-  "followers": 0,
+  "followers": 2,
   "stars": 0,
-  "repos": {},
-  "log": []
+  "repos": {
+   "qiyi-site": {
+    "url": "https://github.com/TulipQiyi/qiyi-site",
+    "stars": 0,
+    "pushedAt": "2026-12-31T15:46:24Z",
+    "createdAt": "2026-12-31T15:46:11Z",
+    "archived": false
+   },
+   "SpacePartyESP": {
+    "url": "https://github.com/TulipQiyi/SpacePartyESP",
+    "stars": 0,
+    "pushedAt": "2026-12-10T12:46:53Z",
+    "createdAt": "2026-12-10T12:46:37Z",
+    "archived": false
+   },
+   "blog": {
+    "url": "https://github.com/TulipQiyi/blog",
+    "stars": 0,
+    "pushedAt": "2026-11-12T17:32:01Z",
+    "createdAt": "2026-08-24T05:49:15Z",
+    "archived": false
+   },
+   "TulipQiyi": {
+    "url": "https://github.com/TulipQiyi/TulipQiyi",
+    "stars": 0,
+    "pushedAt": "2026-10-31T21:49:10Z",
+    "createdAt": "2026-02-15T08:24:31Z",
+    "archived": false
+   }
+  },
+  "log": [
+   {
+    "repo": "qiyi-site",
+    "url": "https://github.com/TulipQiyi/qiyi-site",
+    "type": "repo",
+    "at": "2026-12-31T15:46:11Z"
+   },
+   {
+    "repo": "SpacePartyESP",
+    "url": "https://github.com/TulipQiyi/SpacePartyESP",
+    "type": "repo",
+    "at": "2026-12-10T12:46:37Z"
+   },
+   {
+    "repo": "blog",
+    "url": "https://github.com/TulipQiyi/blog",
+    "type": "push",
+    "at": "2026-11-12T17:32:01Z"
+   },
+   {
+    "repo": "TulipQiyi",
+    "url": "https://github.com/TulipQiyi/TulipQiyi",
+    "type": "push",
+    "at": "2026-10-31T21:49:10Z"
+   }
+  ]
  },
  "days": {
   "from": "2025-12-21",
